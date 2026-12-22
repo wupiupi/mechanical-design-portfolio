@@ -201,3 +201,4 @@ form .check-label input { accent-color: var(--blue); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+.pdf-link { margin-top: 20px; display: inline-flex; align-items: center; gap: 8px; }
