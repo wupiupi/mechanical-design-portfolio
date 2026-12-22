@@ -1,0 +1,33 @@
+{
+  "name": "mechanical-design-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "node server/index.js --dev",
+    "build": "tsc -b && vite build",
+    "start": "node server/index.js",
+    "setup-admin": "node server/setup-admin.js",
+    "test:smoke": "node scripts/smoke-test.mjs",
+    "import:solidworks": "node scripts/import-solidworks.mjs",
+    "export:pages": "node scripts/export-pages.mjs",
+    "build:pages": "tsc -b && node scripts/build-pages.mjs"
+  },
+  "dependencies": {
+    "vite": "^6.3.5",
+    "typescript": "^5.8.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "^0.177.0",
+    "lucide-react": "^0.468.0",
+    "express": "^5.1.0",
+    "multer": "^2.0.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/three": "^0.177.0",
+    "@types/node": "^22.15.0"
+  }
+}
